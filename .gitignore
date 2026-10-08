@@ -1,0 +1,19 @@
+# generated images and figures (large, contain third-party brands)
+results/images/
+results/images_v1/
+results/*.png
+
+# input photos (credited in data/SOURCES.md, not redistributed)
+data/inputs/*
+!data/inputs/.gitkeep
+data/*.rar
+
+# python / jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# os
+Thumbs.db
+desktop.ini
+.DS_Store

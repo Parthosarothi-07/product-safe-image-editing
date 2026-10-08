@@ -1,0 +1,4344 @@
+{
+ "main__sd__bg_replace__01_cereal__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__01_cereal__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 6.06,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.15,
+   "dE_kept": 5.07,
+   "lpips_kept": 0.0431,
+   "halo_pct": 10.4
+  },
+  "comp": {
+   "clip": 26.36,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.4
+  }
+ },
+ "main__sd__bg_replace__01_cereal__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__01_cereal__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.47,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.81,
+   "dE_kept": 5.04,
+   "lpips_kept": 0.0435,
+   "halo_pct": 10.4
+  },
+  "comp": {
+   "clip": 25.71,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.4
+  }
+ },
+ "main__sd__bg_replace__01_cereal__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__01_cereal__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.51,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.46,
+   "dE_kept": 4.83,
+   "lpips_kept": 0.0417,
+   "halo_pct": 10.2
+  },
+  "comp": {
+   "clip": 24.52,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.2
+  }
+ },
+ "main__sd__bg_replace__02_sauce__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__02_sauce__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.53,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.39,
+   "dE_kept": 15.5,
+   "lpips_kept": 0.0834,
+   "halo_pct": 7.5
+  },
+  "comp": {
+   "clip": 28.92,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 7.5
+  }
+ },
+ "main__sd__bg_replace__02_sauce__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__02_sauce__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.54,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.29,
+   "dE_kept": 15.16,
+   "lpips_kept": 0.0811,
+   "halo_pct": 16.8
+  },
+  "comp": {
+   "clip": 29.23,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 16.8
+  }
+ },
+ "main__sd__bg_replace__02_sauce__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__02_sauce__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.56,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.75,
+   "dE_kept": 15.69,
+   "lpips_kept": 0.0866,
+   "halo_pct": 12.8
+  },
+  "comp": {
+   "clip": 27.47,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 12.8
+  }
+ },
+ "main__sd__bg_replace__03_coffee_jar__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__03_coffee_jar__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.58,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.2,
+   "dE_kept": 11.23,
+   "lpips_kept": 0.067,
+   "halo_pct": 33.7
+  },
+  "comp": {
+   "clip": 28.81,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 33.7
+  }
+ },
+ "main__sd__bg_replace__03_coffee_jar__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__03_coffee_jar__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.6,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.27,
+   "dE_kept": 11.45,
+   "lpips_kept": 0.0693,
+   "halo_pct": 32.4
+  },
+  "comp": {
+   "clip": 28.92,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 32.4
+  }
+ },
+ "main__sd__bg_replace__03_coffee_jar__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__03_coffee_jar__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.72,
+   "dE_kept": 11.99,
+   "lpips_kept": 0.0696,
+   "halo_pct": 19.2
+  },
+  "comp": {
+   "clip": 28.65,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 19.2
+  }
+ },
+ "main__sd__bg_replace__04_olive_oil_bottle__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__04_olive_oil_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.18,
+   "dE_kept": 11.49,
+   "lpips_kept": 0.0692,
+   "halo_pct": 3.8
+  },
+  "comp": {
+   "clip": 29.5,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 3.8
+  }
+ },
+ "main__sd__bg_replace__04_olive_oil_bottle__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__04_olive_oil_bottle__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.27,
+   "dE_kept": 12.72,
+   "lpips_kept": 0.0918,
+   "halo_pct": 6.5
+  },
+  "comp": {
+   "clip": 29.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 6.5
+  }
+ },
+ "main__sd__bg_replace__04_olive_oil_bottle__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__04_olive_oil_bottle__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.61,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.16,
+   "dE_kept": 11.93,
+   "lpips_kept": 0.0651,
+   "halo_pct": 7.3
+  },
+  "comp": {
+   "clip": 31.18,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 7.3
+  }
+ },
+ "main__sd__bg_replace__05_canned_food__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__05_canned_food__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.83,
+   "dE_kept": 10.0,
+   "lpips_kept": 0.043,
+   "halo_pct": 0.5
+  },
+  "comp": {
+   "clip": 29.36,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.5
+  }
+ },
+ "main__sd__bg_replace__05_canned_food__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__05_canned_food__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.61,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.63,
+   "dE_kept": 10.42,
+   "lpips_kept": 0.0463,
+   "halo_pct": 0.1
+  },
+  "comp": {
+   "clip": 26.15,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.1
+  }
+ },
+ "main__sd__bg_replace__05_canned_food__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__05_canned_food__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.6,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.75,
+   "dE_kept": 9.43,
+   "lpips_kept": 0.0406,
+   "halo_pct": 0.5
+  },
+  "comp": {
+   "clip": 28.8,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.5
+  }
+ },
+ "main__sd__bg_replace__06_juice_bottle__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__06_juice_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.61,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.05,
+   "dE_kept": 9.67,
+   "lpips_kept": 0.0615,
+   "halo_pct": 20.7
+  },
+  "comp": {
+   "clip": 29.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 20.7
+  }
+ },
+ "main__sd__bg_replace__06_juice_bottle__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__06_juice_bottle__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.61,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.21,
+   "dE_kept": 10.0,
+   "lpips_kept": 0.0689,
+   "halo_pct": 13.5
+  },
+  "comp": {
+   "clip": 29.28,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 13.5
+  }
+ },
+ "main__sd__bg_replace__06_juice_bottle__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__06_juice_bottle__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.34,
+   "dE_kept": 9.39,
+   "lpips_kept": 0.0632,
+   "halo_pct": 18.0
+  },
+  "comp": {
+   "clip": 28.7,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 18.0
+  }
+ },
+ "main__sd__bg_replace__07_cheese__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__07_cheese__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.45,
+   "dE_kept": 9.01,
+   "lpips_kept": 0.0781,
+   "halo_pct": 34.7
+  },
+  "comp": {
+   "clip": 28.85,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 34.7
+  }
+ },
+ "main__sd__bg_replace__07_cheese__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__07_cheese__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.0,
+   "dE_kept": 9.23,
+   "lpips_kept": 0.0857,
+   "halo_pct": 38.5
+  },
+  "comp": {
+   "clip": 28.25,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 38.5
+  }
+ },
+ "main__sd__bg_replace__07_cheese__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__07_cheese__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.61,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.5,
+   "dE_kept": 8.71,
+   "lpips_kept": 0.085,
+   "halo_pct": 41.4
+  },
+  "comp": {
+   "clip": 30.9,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.4
+  }
+ },
+ "main__sd__bg_replace__08_chips_packaging__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__08_chips_packaging__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.08,
+   "dE_kept": 10.77,
+   "lpips_kept": 0.0378,
+   "halo_pct": 44.2
+  },
+  "comp": {
+   "clip": 27.31,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 44.2
+  }
+ },
+ "main__sd__bg_replace__08_chips_packaging__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__08_chips_packaging__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.84,
+   "dE_kept": 11.16,
+   "lpips_kept": 0.0364,
+   "halo_pct": 29.4
+  },
+  "comp": {
+   "clip": 27.88,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 29.4
+  }
+ },
+ "main__sd__bg_replace__08_chips_packaging__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__08_chips_packaging__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.46,
+   "dE_kept": 10.72,
+   "lpips_kept": 0.0333,
+   "halo_pct": 41.5
+  },
+  "comp": {
+   "clip": 25.84,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.5
+  }
+ },
+ "main__sd__bg_replace__09_fresh_apple__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__09_fresh_apple__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.57,
+   "dE_kept": 4.56,
+   "lpips_kept": 0.0784,
+   "halo_pct": 12.3
+  },
+  "comp": {
+   "clip": 24.78,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 12.3
+  }
+ },
+ "main__sd__bg_replace__09_fresh_apple__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__09_fresh_apple__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.01,
+   "dE_kept": 4.74,
+   "lpips_kept": 0.0786,
+   "halo_pct": 29.1
+  },
+  "comp": {
+   "clip": 28.44,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 29.1
+  }
+ },
+ "main__sd__bg_replace__09_fresh_apple__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__09_fresh_apple__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.62,
+   "dE_kept": 4.63,
+   "lpips_kept": 0.0811,
+   "halo_pct": 19.4
+  },
+  "comp": {
+   "clip": 26.13,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 19.4
+  }
+ },
+ "main__sd__bg_replace__10_shampoo__s0__n30__g7.5": {
+  "key": "main__sd__bg_replace__10_shampoo__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.33,
+   "dE_kept": 5.11,
+   "lpips_kept": 0.0487,
+   "halo_pct": 38.6
+  },
+  "comp": {
+   "clip": 29.46,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 38.6
+  }
+ },
+ "main__sd__bg_replace__10_shampoo__s1__n30__g7.5": {
+  "key": "main__sd__bg_replace__10_shampoo__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.47,
+   "dE_kept": 5.41,
+   "lpips_kept": 0.0561,
+   "halo_pct": 61.3
+  },
+  "comp": {
+   "clip": 29.03,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 61.3
+  }
+ },
+ "main__sd__bg_replace__10_shampoo__s2__n30__g7.5": {
+  "key": "main__sd__bg_replace__10_shampoo__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.94,
+   "dE_kept": 4.97,
+   "lpips_kept": 0.0525,
+   "halo_pct": 57.3
+  },
+  "comp": {
+   "clip": 28.84,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 57.3
+  }
+ },
+ "main__sd__insert_object__01_cereal__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__01_cereal__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.62,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.41,
+   "dE_kept": 3.99,
+   "lpips_kept": 0.0331,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__sd__insert_object__01_cereal__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__01_cereal__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 18.73,
+   "dE_kept": 3.67,
+   "lpips_kept": 0.0311,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__sd__insert_object__01_cereal__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__01_cereal__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.27,
+   "dE_kept": 3.72,
+   "lpips_kept": 0.0321,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__sd__insert_object__02_sauce__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__02_sauce__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.28,
+   "dE_kept": 3.67,
+   "lpips_kept": 0.0226,
+   "halo_pct": 72.8
+  },
+  "comp": {
+   "clip": 25.96,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 72.8
+  }
+ },
+ "main__sd__insert_object__02_sauce__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__02_sauce__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.23,
+   "dE_kept": 3.28,
+   "lpips_kept": 0.0209,
+   "halo_pct": 81.1
+  },
+  "comp": {
+   "clip": 25.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 81.1
+  }
+ },
+ "main__sd__insert_object__02_sauce__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__02_sauce__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.8,
+   "dE_kept": 3.35,
+   "lpips_kept": 0.021,
+   "halo_pct": 86.0
+  },
+  "comp": {
+   "clip": 25.87,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 86.0
+  }
+ },
+ "main__sd__insert_object__03_coffee_jar__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__03_coffee_jar__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.64,
+   "dE_kept": 4.06,
+   "lpips_kept": 0.0307,
+   "halo_pct": 69.5
+  },
+  "comp": {
+   "clip": 23.9,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 69.5
+  }
+ },
+ "main__sd__insert_object__03_coffee_jar__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__03_coffee_jar__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.81,
+   "dE_kept": 3.72,
+   "lpips_kept": 0.0282,
+   "halo_pct": 91.1
+  },
+  "comp": {
+   "clip": 23.74,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 91.1
+  }
+ },
+ "main__sd__insert_object__03_coffee_jar__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__03_coffee_jar__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.1,
+   "dE_kept": 3.88,
+   "lpips_kept": 0.0301,
+   "halo_pct": 75.5
+  },
+  "comp": {
+   "clip": 23.82,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 75.5
+  }
+ },
+ "main__sd__insert_object__04_olive_oil_bottle__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__04_olive_oil_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.65,
+   "dE_kept": 4.96,
+   "lpips_kept": 0.0278,
+   "halo_pct": 95.0
+  },
+  "comp": {
+   "clip": 26.45,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 95.0
+  }
+ },
+ "main__sd__insert_object__04_olive_oil_bottle__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__04_olive_oil_bottle__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.63,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.6,
+   "dE_kept": 5.0,
+   "lpips_kept": 0.0238,
+   "halo_pct": 93.5
+  },
+  "comp": {
+   "clip": 26.39,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 93.5
+  }
+ },
+ "main__sd__insert_object__04_olive_oil_bottle__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__04_olive_oil_bottle__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.64,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.19,
+   "dE_kept": 2.79,
+   "lpips_kept": 0.0173,
+   "halo_pct": 97.2
+  },
+  "comp": {
+   "clip": 30.55,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 97.2
+  }
+ },
+ "main__sd__insert_object__05_canned_food__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__05_canned_food__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.65,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.56,
+   "dE_kept": 7.16,
+   "lpips_kept": 0.0409,
+   "halo_pct": 61.6
+  },
+  "comp": {
+   "clip": 25.44,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 61.6
+  }
+ },
+ "main__sd__insert_object__05_canned_food__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__05_canned_food__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 21.34,
+   "dE_kept": 7.12,
+   "lpips_kept": 0.0415,
+   "halo_pct": 57.3
+  },
+  "comp": {
+   "clip": 23.2,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 57.3
+  }
+ },
+ "main__sd__insert_object__05_canned_food__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__05_canned_food__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.71,
+   "dE_kept": 5.14,
+   "lpips_kept": 0.025,
+   "halo_pct": 88.8
+  },
+  "comp": {
+   "clip": 27.64,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 88.8
+  }
+ },
+ "main__sd__insert_object__06_juice_bottle__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__06_juice_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.69,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.07,
+   "dE_kept": 3.5,
+   "lpips_kept": 0.0356,
+   "halo_pct": 98.5
+  },
+  "comp": {
+   "clip": 19.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 98.5
+  }
+ },
+ "main__sd__insert_object__06_juice_bottle__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__06_juice_bottle__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.67,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 18.5,
+   "dE_kept": 3.22,
+   "lpips_kept": 0.0316,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 18.95,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__insert_object__06_juice_bottle__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__06_juice_bottle__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.68,
+   "dE_kept": 3.37,
+   "lpips_kept": 0.0372,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 19.07,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__insert_object__07_cheese__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__07_cheese__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.0,
+   "dE_kept": 4.32,
+   "lpips_kept": 0.067,
+   "halo_pct": 69.0
+  },
+  "comp": {
+   "clip": 20.3,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 69.0
+  }
+ },
+ "main__sd__insert_object__07_cheese__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__07_cheese__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 18.94,
+   "dE_kept": 4.06,
+   "lpips_kept": 0.0665,
+   "halo_pct": 81.6
+  },
+  "comp": {
+   "clip": 20.27,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 81.6
+  }
+ },
+ "main__sd__insert_object__07_cheese__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__07_cheese__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.67,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.71,
+   "dE_kept": 3.99,
+   "lpips_kept": 0.0631,
+   "halo_pct": 81.0
+  },
+  "comp": {
+   "clip": 20.3,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 81.0
+  }
+ },
+ "main__sd__insert_object__08_chips_packaging__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__08_chips_packaging__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.17,
+   "dE_kept": 3.22,
+   "lpips_kept": 0.0334,
+   "halo_pct": 79.0
+  },
+  "comp": {
+   "clip": 23.43,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 79.0
+  }
+ },
+ "main__sd__insert_object__08_chips_packaging__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__08_chips_packaging__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.68,
+   "dE_kept": 3.03,
+   "lpips_kept": 0.0315,
+   "halo_pct": 79.1
+  },
+  "comp": {
+   "clip": 22.09,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 79.1
+  }
+ },
+ "main__sd__insert_object__08_chips_packaging__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__08_chips_packaging__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.65,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.73,
+   "dE_kept": 3.06,
+   "lpips_kept": 0.0334,
+   "halo_pct": 87.8
+  },
+  "comp": {
+   "clip": 21.78,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 87.8
+  }
+ },
+ "main__sd__insert_object__09_fresh_apple__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__09_fresh_apple__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.67,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 21.78,
+   "dE_kept": 3.28,
+   "lpips_kept": 0.0355,
+   "halo_pct": 99.6
+  },
+  "comp": {
+   "clip": 22.73,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.6
+  }
+ },
+ "main__sd__insert_object__09_fresh_apple__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__09_fresh_apple__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 21.53,
+   "dE_kept": 2.89,
+   "lpips_kept": 0.0321,
+   "halo_pct": 99.5
+  },
+  "comp": {
+   "clip": 22.65,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.5
+  }
+ },
+ "main__sd__insert_object__09_fresh_apple__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__09_fresh_apple__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.67,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.26,
+   "dE_kept": 2.81,
+   "lpips_kept": 0.0328,
+   "halo_pct": 94.3
+  },
+  "comp": {
+   "clip": 25.91,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 94.3
+  }
+ },
+ "main__sd__insert_object__10_shampoo__s0__n30__g7.5": {
+  "key": "main__sd__insert_object__10_shampoo__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.69,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.52,
+   "dE_kept": 3.67,
+   "lpips_kept": 0.0349,
+   "halo_pct": 99.0
+  },
+  "comp": {
+   "clip": 20.49,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.0
+  }
+ },
+ "main__sd__insert_object__10_shampoo__s1__n30__g7.5": {
+  "key": "main__sd__insert_object__10_shampoo__s1__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 1,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.67,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.34,
+   "dE_kept": 3.11,
+   "lpips_kept": 0.0275,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 20.23,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__insert_object__10_shampoo__s2__n30__g7.5": {
+  "key": "main__sd__insert_object__10_shampoo__s2__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 2,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.66,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.48,
+   "dE_kept": 3.2,
+   "lpips_kept": 0.0287,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 20.27,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__outpaint__01_cereal__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__01_cereal__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 9.39,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.81,
+   "dE_kept": 4.98,
+   "lpips_kept": 0.0438,
+   "halo_pct": 49.7
+  },
+  "comp": {
+   "clip": 29.27,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 49.7
+  }
+ },
+ "main__sd__outpaint__02_sauce__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__02_sauce__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 9.34,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.44,
+   "dE_kept": 3.86,
+   "lpips_kept": 0.0236,
+   "halo_pct": 84.9
+  },
+  "comp": {
+   "clip": 22.91,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 84.9
+  }
+ },
+ "main__sd__outpaint__03_coffee_jar__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__03_coffee_jar__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 9.35,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.73,
+   "dE_kept": 4.19,
+   "lpips_kept": 0.0372,
+   "halo_pct": 99.6
+  },
+  "comp": {
+   "clip": 26.97,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.6
+  }
+ },
+ "main__sd__outpaint__04_olive_oil_bottle__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__04_olive_oil_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 9.33,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.94,
+   "dE_kept": 4.31,
+   "lpips_kept": 0.0227,
+   "halo_pct": 70.9
+  },
+  "comp": {
+   "clip": 25.39,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 70.9
+  }
+ },
+ "main__sd__outpaint__05_canned_food__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__05_canned_food__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 9.34,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.88,
+   "dE_kept": 7.49,
+   "lpips_kept": 0.0203,
+   "halo_pct": 91.5
+  },
+  "comp": {
+   "clip": 28.36,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 91.5
+  }
+ },
+ "main__sd__outpaint__06_juice_bottle__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__06_juice_bottle__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 9.34,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.22,
+   "dE_kept": 3.39,
+   "lpips_kept": 0.0257,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 25.34,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__outpaint__07_cheese__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__07_cheese__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 9.35,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.69,
+   "dE_kept": 5.09,
+   "lpips_kept": 0.0895,
+   "halo_pct": 95.2
+  },
+  "comp": {
+   "clip": 29.79,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 95.2
+  }
+ },
+ "main__sd__outpaint__08_chips_packaging__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__08_chips_packaging__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 9.45,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.25,
+   "dE_kept": 3.77,
+   "lpips_kept": 0.0223,
+   "halo_pct": 95.9
+  },
+  "comp": {
+   "clip": 26.43,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 95.9
+  }
+ },
+ "main__sd__outpaint__09_fresh_apple__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__09_fresh_apple__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 9.35,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.02,
+   "dE_kept": 2.36,
+   "lpips_kept": 0.0244,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 23.35,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__sd__outpaint__10_shampoo__s0__n30__g7.5": {
+  "key": "main__sd__outpaint__10_shampoo__s0__n30__g7.5",
+  "group": "main",
+  "method": "sd",
+  "task": "outpaint",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 9.35,
+  "vram_mb": 3562,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.76,
+   "dE_kept": 2.98,
+   "lpips_kept": 0.0181,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 25.86,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n20__g5.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n20__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 5.0,
+  "difficulty": "easy",
+  "sec": 3.89,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.25,
+   "dE_kept": 10.34,
+   "lpips_kept": 0.0431,
+   "halo_pct": 0.2
+  },
+  "comp": {
+   "clip": 28.14,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.2
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n20__g5.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n20__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 5.0,
+  "difficulty": "medium",
+  "sec": 3.92,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.49,
+   "dE_kept": 15.03,
+   "lpips_kept": 0.076,
+   "halo_pct": 6.6
+  },
+  "comp": {
+   "clip": 28.95,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 6.6
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n20__g5.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n20__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 5.0,
+  "difficulty": "hard",
+  "sec": 3.91,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.06,
+   "dE_kept": 9.15,
+   "lpips_kept": 0.0832,
+   "halo_pct": 30.9
+  },
+  "comp": {
+   "clip": 26.21,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 30.9
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n30__g5.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n30__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 5.0,
+  "difficulty": "easy",
+  "sec": 5.74,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.04,
+   "dE_kept": 10.3,
+   "lpips_kept": 0.0429,
+   "halo_pct": 0.2
+  },
+  "comp": {
+   "clip": 28.0,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.2
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n30__g5.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n30__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 5.0,
+  "difficulty": "medium",
+  "sec": 5.71,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.09,
+   "dE_kept": 15.36,
+   "lpips_kept": 0.0816,
+   "halo_pct": 4.2
+  },
+  "comp": {
+   "clip": 28.07,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 4.2
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n30__g5.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n30__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 5.0,
+  "difficulty": "hard",
+  "sec": 5.77,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.7,
+   "dE_kept": 9.1,
+   "lpips_kept": 0.0826,
+   "halo_pct": 30.6
+  },
+  "comp": {
+   "clip": 26.04,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 30.6
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n50__g5.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n50__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 5.0,
+  "difficulty": "easy",
+  "sec": 9.42,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.32,
+   "dE_kept": 10.19,
+   "lpips_kept": 0.0432,
+   "halo_pct": 0.4
+  },
+  "comp": {
+   "clip": 30.26,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.4
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n50__g5.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n50__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 5.0,
+  "difficulty": "medium",
+  "sec": 9.39,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.7,
+   "dE_kept": 15.55,
+   "lpips_kept": 0.0833,
+   "halo_pct": 7.6
+  },
+  "comp": {
+   "clip": 28.48,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 7.6
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n50__g5.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n50__g5.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 5.0,
+  "difficulty": "hard",
+  "sec": 9.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.01,
+   "dE_kept": 8.89,
+   "lpips_kept": 0.081,
+   "halo_pct": 34.0
+  },
+  "comp": {
+   "clip": 27.62,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 34.0
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n20__g7.5": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n20__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 3.94,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.74,
+   "dE_kept": 10.02,
+   "lpips_kept": 0.042,
+   "halo_pct": 0.7
+  },
+  "comp": {
+   "clip": 29.54,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.7
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n20__g7.5": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n20__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 3.97,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.49,
+   "dE_kept": 15.36,
+   "lpips_kept": 0.0816,
+   "halo_pct": 6.1
+  },
+  "comp": {
+   "clip": 29.19,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 6.1
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n20__g7.5": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n20__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 3.96,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.04,
+   "dE_kept": 9.12,
+   "lpips_kept": 0.0798,
+   "halo_pct": 33.7
+  },
+  "comp": {
+   "clip": 26.46,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 33.7
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n30__g7.5": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n30__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.72,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.83,
+   "dE_kept": 10.0,
+   "lpips_kept": 0.043,
+   "halo_pct": 0.5
+  },
+  "comp": {
+   "clip": 29.36,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.5
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n30__g7.5": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n30__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.73,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.39,
+   "dE_kept": 15.5,
+   "lpips_kept": 0.0834,
+   "halo_pct": 7.5
+  },
+  "comp": {
+   "clip": 28.92,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 7.5
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n30__g7.5": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n30__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.79,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.45,
+   "dE_kept": 9.01,
+   "lpips_kept": 0.0781,
+   "halo_pct": 34.7
+  },
+  "comp": {
+   "clip": 28.85,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 34.7
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n50__g7.5": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n50__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 9.37,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.92,
+   "dE_kept": 9.93,
+   "lpips_kept": 0.0431,
+   "halo_pct": 0.5
+  },
+  "comp": {
+   "clip": 28.7,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.5
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n50__g7.5": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n50__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 9.35,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.69,
+   "dE_kept": 15.81,
+   "lpips_kept": 0.0868,
+   "halo_pct": 13.5
+  },
+  "comp": {
+   "clip": 29.15,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 13.5
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n50__g7.5": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n50__g7.5",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 9.37,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.46,
+   "dE_kept": 8.83,
+   "lpips_kept": 0.078,
+   "halo_pct": 39.3
+  },
+  "comp": {
+   "clip": 29.89,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 39.3
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n20__g10.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n20__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 10.0,
+  "difficulty": "easy",
+  "sec": 3.93,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.03,
+   "dE_kept": 10.04,
+   "lpips_kept": 0.0445,
+   "halo_pct": 0.4
+  },
+  "comp": {
+   "clip": 29.62,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.4
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n20__g10.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n20__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 10.0,
+  "difficulty": "medium",
+  "sec": 3.95,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.37,
+   "dE_kept": 15.65,
+   "lpips_kept": 0.0837,
+   "halo_pct": 5.9
+  },
+  "comp": {
+   "clip": 28.38,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 5.9
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n20__g10.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n20__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 20,
+  "guidance": 10.0,
+  "difficulty": "hard",
+  "sec": 3.94,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.51,
+   "dE_kept": 8.98,
+   "lpips_kept": 0.0754,
+   "halo_pct": 36.7
+  },
+  "comp": {
+   "clip": 29.92,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 36.7
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n30__g10.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n30__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 10.0,
+  "difficulty": "easy",
+  "sec": 5.8,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.03,
+   "dE_kept": 10.0,
+   "lpips_kept": 0.0457,
+   "halo_pct": 0.3
+  },
+  "comp": {
+   "clip": 29.64,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.3
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n30__g10.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n30__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 10.0,
+  "difficulty": "medium",
+  "sec": 5.72,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.31,
+   "dE_kept": 15.89,
+   "lpips_kept": 0.0886,
+   "halo_pct": 16.0
+  },
+  "comp": {
+   "clip": 29.63,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 16.0
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n30__g10.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n30__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 30,
+  "guidance": 10.0,
+  "difficulty": "hard",
+  "sec": 5.77,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.03,
+   "dE_kept": 8.85,
+   "lpips_kept": 0.077,
+   "halo_pct": 36.6
+  },
+  "comp": {
+   "clip": 28.84,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 36.6
+  }
+ },
+ "sweep__sd__bg_replace__05_canned_food__s0__n50__g10.0": {
+  "key": "sweep__sd__bg_replace__05_canned_food__s0__n50__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 10.0,
+  "difficulty": "easy",
+  "sec": 9.41,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.81,
+   "dE_kept": 9.94,
+   "lpips_kept": 0.0471,
+   "halo_pct": 0.6
+  },
+  "comp": {
+   "clip": 29.43,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.6
+  }
+ },
+ "sweep__sd__bg_replace__02_sauce__s0__n50__g10.0": {
+  "key": "sweep__sd__bg_replace__02_sauce__s0__n50__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 10.0,
+  "difficulty": "medium",
+  "sec": 9.45,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.71,
+   "dE_kept": 16.06,
+   "lpips_kept": 0.0844,
+   "halo_pct": 23.5
+  },
+  "comp": {
+   "clip": 28.12,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 23.5
+  }
+ },
+ "sweep__sd__bg_replace__07_cheese__s0__n50__g10.0": {
+  "key": "sweep__sd__bg_replace__07_cheese__s0__n50__g10.0",
+  "group": "sweep",
+  "method": "sd",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": 50,
+  "guidance": 10.0,
+  "difficulty": "hard",
+  "sec": 9.39,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.14,
+   "dE_kept": 8.73,
+   "lpips_kept": 0.0765,
+   "halo_pct": 40.1
+  },
+  "comp": {
+   "clip": 30.04,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 40.1
+  }
+ },
+ "main__lama__bg_replace__01_cereal__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__01_cereal__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 1.34,
+  "vram_mb": 402,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.5
+  },
+  "comp": {
+   "clip": 23.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.5
+  }
+ },
+ "main__lama__bg_replace__02_sauce__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__02_sauce__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 2.31,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.41,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 39.1
+  },
+  "comp": {
+   "clip": 22.41,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 39.1
+  }
+ },
+ "main__lama__bg_replace__03_coffee_jar__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__03_coffee_jar__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.11,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.22,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 19.0
+  },
+  "comp": {
+   "clip": 27.22,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 19.0
+  }
+ },
+ "main__lama__bg_replace__04_olive_oil_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__04_olive_oil_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.79,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 1.5
+  },
+  "comp": {
+   "clip": 26.79,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 1.5
+  }
+ },
+ "main__lama__bg_replace__05_canned_food__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__05_canned_food__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.65,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 3.2
+  },
+  "comp": {
+   "clip": 22.65,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 3.2
+  }
+ },
+ "main__lama__bg_replace__06_juice_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__06_juice_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.27,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.9
+  },
+  "comp": {
+   "clip": 25.27,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.9
+  }
+ },
+ "main__lama__bg_replace__07_cheese__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__07_cheese__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.98,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.4
+  },
+  "comp": {
+   "clip": 26.98,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.4
+  }
+ },
+ "main__lama__bg_replace__08_chips_packaging__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__08_chips_packaging__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.91,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 53.2
+  },
+  "comp": {
+   "clip": 24.91,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 53.2
+  }
+ },
+ "main__lama__bg_replace__09_fresh_apple__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__09_fresh_apple__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.55,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 57.1
+  },
+  "comp": {
+   "clip": 24.55,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 57.1
+  }
+ },
+ "main__lama__bg_replace__10_shampoo__s0__nNone__g7.5": {
+  "key": "main__lama__bg_replace__10_shampoo__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.08,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 49.9
+  },
+  "comp": {
+   "clip": 27.08,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 49.9
+  }
+ },
+ "main__lama__insert_object__01_cereal__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__01_cereal__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__insert_object__02_sauce__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__02_sauce__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.11,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.5,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 85.6
+  },
+  "comp": {
+   "clip": 25.5,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 85.6
+  }
+ },
+ "main__lama__insert_object__03_coffee_jar__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__03_coffee_jar__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 89.7
+  },
+  "comp": {
+   "clip": 23.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 89.7
+  }
+ },
+ "main__lama__insert_object__04_olive_oil_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__04_olive_oil_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.11,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.48,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 96.3
+  },
+  "comp": {
+   "clip": 26.48,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 96.3
+  }
+ },
+ "main__lama__insert_object__05_canned_food__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__05_canned_food__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 22.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__insert_object__06_juice_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__06_juice_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.03,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 19.03,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__insert_object__07_cheese__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__07_cheese__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 20.38,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 74.9
+  },
+  "comp": {
+   "clip": 20.38,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 74.9
+  }
+ },
+ "main__lama__insert_object__08_chips_packaging__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__08_chips_packaging__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.1,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 21.56,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 98.3
+  },
+  "comp": {
+   "clip": 21.56,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 98.3
+  }
+ },
+ "main__lama__insert_object__09_fresh_apple__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__09_fresh_apple__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.11,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.56,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.5
+  },
+  "comp": {
+   "clip": 22.56,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.5
+  }
+ },
+ "main__lama__insert_object__10_shampoo__s0__nNone__g7.5": {
+  "key": "main__lama__insert_object__10_shampoo__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.11,
+  "vram_mb": 403,
+  "nsfw": false,
+  "raw": {
+   "clip": 19.88,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 19.88,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__outpaint__01_cereal__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__01_cereal__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 0.17,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.33,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 54.9
+  },
+  "comp": {
+   "clip": 27.33,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 54.9
+  }
+ },
+ "main__lama__outpaint__02_sauce__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__02_sauce__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 1.86,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.0,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 97.5
+  },
+  "comp": {
+   "clip": 23.0,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 97.5
+  }
+ },
+ "main__lama__outpaint__03_coffee_jar__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__03_coffee_jar__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.35,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.24,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 26.24,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__outpaint__04_olive_oil_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__04_olive_oil_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 0.16,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 23.05,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.7
+  },
+  "comp": {
+   "clip": 23.05,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 99.7
+  }
+ },
+ "main__lama__outpaint__05_canned_food__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__05_canned_food__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.15,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.13,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 94.1
+  },
+  "comp": {
+   "clip": 25.13,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 94.1
+  }
+ },
+ "main__lama__outpaint__06_juice_bottle__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__06_juice_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.14,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.25,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 24.25,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__outpaint__07_cheese__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__07_cheese__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.15,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.44,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 97.9
+  },
+  "comp": {
+   "clip": 24.44,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 97.9
+  }
+ },
+ "main__lama__outpaint__08_chips_packaging__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__08_chips_packaging__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 0.15,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 24.17,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 24.17,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__outpaint__09_fresh_apple__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__09_fresh_apple__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.15,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 22.85,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 22.85,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__lama__outpaint__10_shampoo__s0__nNone__g7.5": {
+  "key": "main__lama__outpaint__10_shampoo__s0__nNone__g7.5",
+  "group": "main",
+  "method": "lama",
+  "task": "outpaint",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 0.15,
+  "vram_mb": 501,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.55,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  },
+  "comp": {
+   "clip": 25.55,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 100.0
+  }
+ },
+ "main__ip2p__bg_replace__01_cereal__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__01_cereal__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.12,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.6,
+   "dE_kept": 48.06,
+   "lpips_kept": 0.8488,
+   "halo_pct": 89.1
+  },
+  "comp": {
+   "clip": 24.59,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 89.1
+  }
+ },
+ "main__ip2p__bg_replace__01_cereal__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__01_cereal__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "01_cereal",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.2,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.14,
+   "dE_kept": 31.14,
+   "lpips_kept": 0.3314,
+   "halo_pct": 88.8
+  },
+  "comp": {
+   "clip": 24.33,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 88.8
+  }
+ },
+ "main__ip2p__bg_replace__02_sauce__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__02_sauce__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.2,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.11,
+   "dE_kept": 32.59,
+   "lpips_kept": 0.1583,
+   "halo_pct": 69.7
+  },
+  "comp": {
+   "clip": 29.54,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 69.7
+  }
+ },
+ "main__ip2p__bg_replace__02_sauce__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__02_sauce__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "02_sauce",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.22,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.02,
+   "dE_kept": 24.37,
+   "lpips_kept": 0.1067,
+   "halo_pct": 72.7
+  },
+  "comp": {
+   "clip": 28.35,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 72.7
+  }
+ },
+ "main__ip2p__bg_replace__03_coffee_jar__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__03_coffee_jar__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.24,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.61,
+   "dE_kept": 20.42,
+   "lpips_kept": 0.0913,
+   "halo_pct": 34.1
+  },
+  "comp": {
+   "clip": 29.77,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 34.1
+  }
+ },
+ "main__ip2p__bg_replace__03_coffee_jar__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__03_coffee_jar__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "03_coffee_jar",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.28,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.65,
+   "dE_kept": 23.89,
+   "lpips_kept": 0.1381,
+   "halo_pct": 38.4
+  },
+  "comp": {
+   "clip": 30.12,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 38.4
+  }
+ },
+ "main__ip2p__bg_replace__04_olive_oil_bottle__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__04_olive_oil_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.3,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.99,
+   "dE_kept": 41.5,
+   "lpips_kept": 0.611,
+   "halo_pct": 4.8
+  },
+  "comp": {
+   "clip": 30.48,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 4.8
+  }
+ },
+ "main__ip2p__bg_replace__04_olive_oil_bottle__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__04_olive_oil_bottle__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "04_olive_oil_bottle",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.3,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.48,
+   "dE_kept": 40.24,
+   "lpips_kept": 0.3581,
+   "halo_pct": 10.4
+  },
+  "comp": {
+   "clip": 29.01,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 10.4
+  }
+ },
+ "main__ip2p__bg_replace__05_canned_food__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__05_canned_food__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.7,
+   "dE_kept": 43.75,
+   "lpips_kept": 0.6173,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 27.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__bg_replace__05_canned_food__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__05_canned_food__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "05_canned_food",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.31,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.49,
+   "dE_kept": 47.92,
+   "lpips_kept": 0.7892,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 29.35,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__bg_replace__06_juice_bottle__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__06_juice_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.32,
+   "dE_kept": 20.85,
+   "lpips_kept": 0.1622,
+   "halo_pct": 90.9
+  },
+  "comp": {
+   "clip": 28.34,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 90.9
+  }
+ },
+ "main__ip2p__bg_replace__06_juice_bottle__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__06_juice_bottle__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "06_juice_bottle",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.56,
+   "dE_kept": 20.77,
+   "lpips_kept": 0.1338,
+   "halo_pct": 90.3
+  },
+  "comp": {
+   "clip": 28.48,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 90.3
+  }
+ },
+ "main__ip2p__bg_replace__07_cheese__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__07_cheese__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.39,
+   "dE_kept": 14.88,
+   "lpips_kept": 0.1077,
+   "halo_pct": 20.2
+  },
+  "comp": {
+   "clip": 27.52,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 20.2
+  }
+ },
+ "main__ip2p__bg_replace__07_cheese__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__07_cheese__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "07_cheese",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 26.84,
+   "dE_kept": 14.45,
+   "lpips_kept": 0.1039,
+   "halo_pct": 25.0
+  },
+  "comp": {
+   "clip": 27.56,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 25.0
+  }
+ },
+ "main__ip2p__bg_replace__08_chips_packaging__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__08_chips_packaging__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.83,
+   "dE_kept": 18.29,
+   "lpips_kept": 0.1012,
+   "halo_pct": 84.2
+  },
+  "comp": {
+   "clip": 30.63,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 84.2
+  }
+ },
+ "main__ip2p__bg_replace__08_chips_packaging__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__08_chips_packaging__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "08_chips_packaging",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.33,
+   "dE_kept": 17.82,
+   "lpips_kept": 0.0781,
+   "halo_pct": 92.7
+  },
+  "comp": {
+   "clip": 31.23,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 92.7
+  }
+ },
+ "main__ip2p__bg_replace__09_fresh_apple__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__09_fresh_apple__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.31,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.63,
+   "dE_kept": 62.2,
+   "lpips_kept": 0.7092,
+   "halo_pct": 26.0
+  },
+  "comp": {
+   "clip": 29.35,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 26.0
+  }
+ },
+ "main__ip2p__bg_replace__09_fresh_apple__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__09_fresh_apple__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "09_fresh_apple",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.31,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.53,
+   "dE_kept": 62.61,
+   "lpips_kept": 0.721,
+   "halo_pct": 41.9
+  },
+  "comp": {
+   "clip": 30.62,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 41.9
+  }
+ },
+ "main__ip2p__bg_replace__10_shampoo__s0__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__10_shampoo__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 29.52,
+   "dE_kept": 13.35,
+   "lpips_kept": 0.0924,
+   "halo_pct": 70.4
+  },
+  "comp": {
+   "clip": 29.13,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 70.4
+  }
+ },
+ "main__ip2p__bg_replace__10_shampoo__s1__nNone__g7.5": {
+  "key": "main__ip2p__bg_replace__10_shampoo__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "bg_replace",
+  "image": "10_shampoo",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.73,
+   "dE_kept": 13.32,
+   "lpips_kept": 0.1121,
+   "halo_pct": 78.8
+  },
+  "comp": {
+   "clip": 28.65,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 78.8
+  }
+ },
+ "main__ip2p__insert_object__01_cereal__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__01_cereal__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.22,
+   "dE_kept": 21.09,
+   "lpips_kept": 0.1897,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__01_cereal__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__01_cereal__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "01_cereal",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "edge case",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 27.24,
+   "dE_kept": 21.41,
+   "lpips_kept": 0.1901,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 18.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__02_sauce__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__02_sauce__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 31.05,
+   "dE_kept": 42.67,
+   "lpips_kept": 0.6236,
+   "halo_pct": 19.4
+  },
+  "comp": {
+   "clip": 26.99,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 19.4
+  }
+ },
+ "main__ip2p__insert_object__02_sauce__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__02_sauce__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "02_sauce",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.32,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 35.76,
+   "dE_kept": 36.49,
+   "lpips_kept": 0.5415,
+   "halo_pct": 18.6
+  },
+  "comp": {
+   "clip": 28.95,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 18.6
+  }
+ },
+ "main__ip2p__insert_object__03_coffee_jar__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__03_coffee_jar__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.35,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 34.15,
+   "dE_kept": 35.13,
+   "lpips_kept": 0.5514,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 27.45,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__03_coffee_jar__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__03_coffee_jar__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "03_coffee_jar",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 34.56,
+   "dE_kept": 30.13,
+   "lpips_kept": 0.4881,
+   "halo_pct": 1.8
+  },
+  "comp": {
+   "clip": 27.38,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 1.8
+  }
+ },
+ "main__ip2p__insert_object__04_olive_oil_bottle__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__04_olive_oil_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.96,
+   "dE_kept": 15.69,
+   "lpips_kept": 0.4965,
+   "halo_pct": 6.0
+  },
+  "comp": {
+   "clip": 30.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 6.0
+  }
+ },
+ "main__ip2p__insert_object__04_olive_oil_bottle__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__04_olive_oil_bottle__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "04_olive_oil_bottle",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "medium",
+  "sec": 5.33,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.74,
+   "dE_kept": 16.58,
+   "lpips_kept": 0.507,
+   "halo_pct": 11.0
+  },
+  "comp": {
+   "clip": 31.01,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 11.0
+  }
+ },
+ "main__ip2p__insert_object__05_canned_food__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__05_canned_food__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 33.94,
+   "dE_kept": 29.63,
+   "lpips_kept": 0.4628,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 29.66,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__05_canned_food__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__05_canned_food__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "05_canned_food",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.27,
+   "dE_kept": 31.32,
+   "lpips_kept": 0.4827,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 29.83,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__06_juice_bottle__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__06_juice_bottle__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.35,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 25.95,
+   "dE_kept": 29.29,
+   "lpips_kept": 0.5008,
+   "halo_pct": 38.7
+  },
+  "comp": {
+   "clip": 25.91,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 38.7
+  }
+ },
+ "main__ip2p__insert_object__06_juice_bottle__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__06_juice_bottle__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "06_juice_bottle",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.73,
+   "dE_kept": 31.98,
+   "lpips_kept": 0.5479,
+   "halo_pct": 37.0
+  },
+  "comp": {
+   "clip": 22.47,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 37.0
+  }
+ },
+ "main__ip2p__insert_object__07_cheese__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__07_cheese__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.66,
+   "dE_kept": 30.84,
+   "lpips_kept": 0.4708,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 23.58,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__07_cheese__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__07_cheese__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "07_cheese",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.99,
+   "dE_kept": 31.74,
+   "lpips_kept": 0.489,
+   "halo_pct": 0.2
+  },
+  "comp": {
+   "clip": 23.21,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.2
+  }
+ },
+ "main__ip2p__insert_object__08_chips_packaging__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__08_chips_packaging__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 33.76,
+   "dE_kept": 36.62,
+   "lpips_kept": 0.6854,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 27.05,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__08_chips_packaging__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__08_chips_packaging__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "08_chips_packaging",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "hard",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.87,
+   "dE_kept": 38.63,
+   "lpips_kept": 0.6899,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 27.94,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__09_fresh_apple__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__09_fresh_apple__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 33.57,
+   "dE_kept": 53.33,
+   "lpips_kept": 0.762,
+   "halo_pct": 0.0
+  },
+  "comp": {
+   "clip": 25.66,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.0
+  }
+ },
+ "main__ip2p__insert_object__09_fresh_apple__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__09_fresh_apple__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "09_fresh_apple",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.35,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 32.84,
+   "dE_kept": 55.55,
+   "lpips_kept": 0.7851,
+   "halo_pct": 0.2
+  },
+  "comp": {
+   "clip": 25.99,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 0.2
+  }
+ },
+ "main__ip2p__insert_object__10_shampoo__s0__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__10_shampoo__s0__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 0,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.34,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 28.08,
+   "dE_kept": 33.49,
+   "lpips_kept": 0.6489,
+   "halo_pct": 1.9
+  },
+  "comp": {
+   "clip": 25.76,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 1.9
+  }
+ },
+ "main__ip2p__insert_object__10_shampoo__s1__nNone__g7.5": {
+  "key": "main__ip2p__insert_object__10_shampoo__s1__nNone__g7.5",
+  "group": "main",
+  "method": "ip2p",
+  "task": "insert_object",
+  "image": "10_shampoo",
+  "seed": 1,
+  "steps": null,
+  "guidance": 7.5,
+  "difficulty": "easy",
+  "sec": 5.35,
+  "vram_mb": 3258,
+  "nsfw": false,
+  "raw": {
+   "clip": 30.45,
+   "dE_kept": 55.25,
+   "lpips_kept": 0.8326,
+   "halo_pct": 1.8
+  },
+  "comp": {
+   "clip": 25.32,
+   "dE_kept": 0.0,
+   "lpips_kept": 0.0,
+   "halo_pct": 1.8
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Install PyTorch first with CUDA (see README), then:
+diffusers
+transformers
+accelerate
+safetensors
+rembg
+onnxruntime
+lpips
+scikit-image
+pandas
+matplotlib
+pillow
+numpy
+notebook

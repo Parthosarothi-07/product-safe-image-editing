@@ -1,0 +1,17 @@
+task,method,version,clip,dE_kept,lpips_kept,halo_pct,sec,vram_mb,nsfw,n
+bg_replace,ip2p,comp,29.22,0.0,0.0,47.25,5.3,3258,0,18
+bg_replace,ip2p,raw,29.6,29.62,0.29,47.25,5.3,3258,0,18
+bg_replace,lama,comp,25.32,0.0,0.0,34.03,0.35,403,0,9
+bg_replace,lama,raw,25.32,0.0,0.0,34.03,0.35,403,0,9
+bg_replace,sd,comp,28.49,0.0,0.0,23.74,5.61,3258,0,27
+bg_replace,sd,raw,28.42,9.82,0.07,23.74,5.61,3258,0,27
+insert_object,ip2p,comp,26.92,0.0,0.0,7.59,5.34,3258,0,18
+insert_object,ip2p,raw,32.18,35.24,0.59,7.59,5.34,3258,0,18
+insert_object,lama,comp,22.43,0.0,0.0,93.81,0.1,403,0,9
+insert_object,lama,raw,22.43,0.0,0.0,93.81,0.1,403,0,9
+insert_object,sd,comp,23.19,0.0,0.0,86.59,5.66,3258,0,27
+insert_object,sd,raw,22.6,3.88,0.03,86.59,5.66,3258,0,27
+outpaint,lama,comp,24.3,0.0,0.0,98.8,0.36,501,0,9
+outpaint,lama,raw,24.3,0.0,0.0,98.8,0.36,501,0,9
+outpaint,sd,comp,26.04,0.0,0.0,93.11,9.36,3562,0,9
+outpaint,sd,raw,25.88,4.16,0.03,93.11,9.36,3562,0,9
