@@ -2,7 +2,7 @@
 
 Can open-source models do what Canva Magic Studio does for retail ad creative (swap backgrounds, add props, extend a packshot into a banner) **without changing the product itself**?
 
-I tested three editing approaches on ten real product photos on a 6 GB laptop GPU, scored 270 edits on prompt match, product colour change, perceptual change, speed and memory, and found the one thing that actually protects the product: pasting the original pixels back after generation.
+I tested three editing approaches on ten real product photos on a 6 GB laptop GPU, scored 167 edits on prompt match, product colour change, perceptual change, speed and memory, and found the one thing that actually protects the product: pasting the original pixels back after generation.
 
 Built as the hands-on part of a generative AI case study (Macquarie University, COMP8410, 2026) on adopting AI image editing for supermarket retail media.
 
